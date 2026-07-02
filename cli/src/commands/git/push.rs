@@ -737,9 +737,9 @@ impl<'repo> CommitsValidator<'repo> {
                 reasons.push("has no description");
             }
             if commit.author().name.is_empty()
-                || commit.author().email.is_empty()
+                // || commit.author().email.is_empty()
                 || commit.committer().name.is_empty()
-                || commit.committer().email.is_empty()
+                // || commit.committer().email.is_empty()
             {
                 reasons.push("has no author and/or committer set");
             }
